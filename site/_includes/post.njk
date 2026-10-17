@@ -1,0 +1,16 @@
+---
+layout: base.njk
+isPost: true
+---
+<article class="article-page">
+  <header class="article-header">
+    <a class="back-link" href="/blog/">← All articles</a>
+    {% if draft %}<p class="draft-banner">Draft preview — excluded from the published site.</p>{% endif %}
+    <p class="eyebrow">{{ topic | default('Notes') | escape }}</p>
+    <h1>{{ title | escape }}</h1>
+    <p class="blog-intro">{{ description | escape }}</p>
+    <p class="post-meta">Ruth Eneyi Ikwu <span><time datetime="{{ page.date | isoDate }}">{{ page.date | readableDate }}</time></span><span>{{ content | readingTime }} min read</span></p>
+  </header>
+  <div class="prose">{{ content | safe }}</div>
+  <div class="article-end"><p>Ruth Eneyi Ikwu, PhD<br><span>Data science · Machine learning · Responsible AI</span></p><a href="/blog/">More writing →</a></div>
+</article>

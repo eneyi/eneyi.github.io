@@ -1,0 +1,13 @@
+{
+  "name": "eneyi-portfolio",
+  "private": true,
+  "scripts": {
+    "build": "npm run clean && eleventy",
+    "dev": "npm run clean && eleventy --serve --port=8766",
+    "preview:drafts": "npm run clean && BLOG_DRAFTS=1 eleventy --serve --port=8766",
+    "clean": "node -e \"require('node:fs').rmSync('_site', {recursive:true, force:true})\""
+  },
+  "devDependencies": {
+    "@11ty/eleventy": "^3.1.2"
+  }
+}

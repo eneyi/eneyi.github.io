@@ -1,0 +1,38 @@
+[
+  {
+    "title": "Beyond The VIF: Collinearity Analysis for Bias Mitigation and Predictive Accuracy",
+    "date": "2023-07-31",
+    "topic": "Data science",
+    "description": "Exploring collinearity, bias mitigation and predictive accuracy in machine learning.",
+    "url": "https://goodrobotsai.medium.com/beyond-the-vif-collinearity-analysis-for-bias-mitigation-and-predictive-accuracy-18fbba3f7aa2",
+    "image": "https://miro.medium.com/v2/resize:fit:1358/format:webp/1*bhZMbKnfUnOaFjPzHzMmxg.png",
+    "imageAlt": "Cover of Beyond The VIF"
+  },
+  {
+    "title": "What are Prompt Injection Attacks?",
+    "date": "2023-06-14",
+    "topic": "AI security",
+    "description": "An introduction to prompts and how attackers can manipulate the instructions given to AI systems.",
+    "url": "https://goodrobotsai.medium.com/what-are-prompt-injection-attacks-30a1c9c6c4ef",
+    "image": "/assets/images/blog-cover.svg",
+    "imageAlt": "Good Robots AI — notes on artificial intelligence by Ruth Eneyi Ikwu"
+  },
+  {
+    "title": "Extracting Feature Vectors For Malicious URL Detection",
+    "date": "2021-08-12",
+    "topic": "Feature engineering",
+    "description": "Using the structure and lexical properties of URLs to build features for malicious URL detection.",
+    "url": "https://goodrobotsai.medium.com/extracting-feature-vectors-from-url-strings-for-malicious-url-detection-cbafc24737a",
+    "image": "https://miro.medium.com/v2/resize:fit:1358/format:webp/1*2agrawvwCYZMt9-1e3WQiA.png",
+    "imageAlt": "Cover of Extracting Feature Vectors For Malicious URL Detection"
+  },
+  {
+    "title": "Predicting the Maliciousness of URLs",
+    "date": "2020-05-06",
+    "topic": "Machine learning",
+    "description": "Creating feature vectors for separating malicious and benign URLs.",
+    "url": "https://goodrobotsai.medium.com/predicting-the-maliciousness-of-urls-24e12067be5",
+    "image": "https://miro.medium.com/v2/resize:fit:1358/format:webp/1*E7CscN3339GQKk0D6qKpHQ.png",
+    "imageAlt": "Cover of Predicting the Maliciousness of URLs"
+  }
+]

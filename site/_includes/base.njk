@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#122c34">
+  <title>{{ title | escape }} | Ruth Eneyi Ikwu</title>
+  <meta name="description" content="{{ description | escape }}">
+  <link rel="canonical" href="https://eneyi.github.io{{ page.url }}">
+  <meta property="og:type" content="{% if isPost %}article{% else %}website{% endif %}">
+  <meta property="og:title" content="{{ title | escape }}">
+  <meta property="og:description" content="{{ description | escape }}">
+  <meta property="og:url" content="https://eneyi.github.io{{ page.url }}">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23122c34'/%3E%3Ctext x='32' y='44' text-anchor='middle' font-family='Georgia,serif' font-size='44' fill='%23c6f488'%3Er%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="wrap">
+    <header class="topbar"><a class="brand" href="/" aria-label="Ruth Eneyi Ikwu, home">eneyi<span>.</span></a><nav aria-label="Main navigation"><a href="/#experience">Experience</a><a href="/#work">Work</a><a href="/blog/" {% if page.url == '/blog/' %}aria-current="page"{% endif %}>Blog</a><a href="/#contact">Contact</a></nav></header>
+    <main id="main">{{ content | safe }}</main>
+    <footer><span>Ruth Eneyi Ikwu, PhD</span><div class="socials"><a href="/">Portfolio</a><a href="https://github.com/eneyi">GitHub</a><a href="https://goodrobotsai.medium.com/">Medium</a></div></footer>
+  </div>
+</body>
+</html>
