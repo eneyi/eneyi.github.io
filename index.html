@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#122c34">
   <title>Ruth Eneyi Ikwu, PhD | Data Science & Machine Learning</title>
-          <meta name="description" content="Ruth Eneyi Ikwu, PhD, founder and research lead at Hyplate, senior data scientist and machine learning engineer working on media safety, production ML and AI ethics.">
+          <meta name="description" content="Ruth Eneyi Ikwu, PhD, founder and research lead at Hyplate, senior data scientist and machine learning engineer working on language evaluation, production ML and AI ethics.">
   <link rel="canonical" href="https://eneyi.github.io/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Ruth Eneyi Ikwu, PhD — Data Science & Machine Learning">
@@ -27,13 +27,13 @@
           <p class="eyebrow" aria-hidden="true">&nbsp;</p>
           <h1 id="name">Ruth Eneyi<br>Ikwu <span class="degree">PhD</span></h1>
           <p class="role">Senior Data Scientist &amp;<br>Machine Learning Engineer</p>
-          <p class="intro">I founded <a href="https://codebook.hyplate.io/">Hyplate</a> to study how news coverage shapes our understanding of events. I lead research on measuring propaganda and framing bias across text, voice, images and video. At Virgin Media O2, I build and deploy models for recommendations, call routing and pricing.</p>
+          <p class="intro">I founded <a href="https://codebook.hyplate.io/">Hyplate</a> to study how we can measure persuasion, manipulation and bias in language across text, voice, images and video. At Virgin Media O2, I build and deploy models for recommendations, call routing and pricing.</p>
           <div class="actions"><a class="button primary" href="mailto:ruth.ikwu@outlook.com">Get in touch <span aria-hidden="true">↗</span></a><a class="button secondary" href="https://www.linkedin.com/in/ruth-i-83a699118/">LinkedIn <span aria-hidden="true">↗</span></a></div>
         </div>
         <aside class="focus" aria-label="Areas of focus">
           <p class="eyebrow">Areas of focus</p>
           <h2>Research and practice</h2>
-          <div class="focus-item"><strong>Media safety</strong><p>Measuring how language, visuals and delivery frame the same news event.</p></div>
+          <div class="focus-item"><strong>Language and persuasion</strong><p>Designing metrics, annotation guidelines and tests for AI-generated material.</p></div>
           <div class="focus-item"><strong>Production machine learning</strong><p>Personalisation, causal modelling and automated model monitoring and retraining.</p></div>
           <div class="focus-item"><strong>Responsible AI</strong><p>Fairness, transparency and accountability metrics, from training data to model evaluation.</p></div>
         </aside>
@@ -46,10 +46,20 @@
       <section class="section" id="experience" aria-labelledby="experience-heading">
         <div class="section-head"><h2 id="experience-heading">Experience with impact</h2><p class="eyebrow">Industry &amp; research</p></div>
         <div class="experience-grid">
-          <article class="job"><div class="job-head"><h3>Hyplate</h3><span class="date">Jan 2026–present</span></div>
-            <p class="job-role">Founder and Research Lead</p>
-            <p>I drew on over 200 published sources to design 46 metrics, specifying formulas, extractable features and model requirements. I wrote a <a href="https://codebook.hyplate.io/">codebook of 124 labels</a> across eight tiers, with decision tests and near-miss examples for annotating spans, articles and sources.</p>
-            <details><summary>Data pipeline and validation</summary><p>I built Scrapy news crawlers, a typed Pydantic schema for events, coverage and actors, and a resumable pipeline to collect about 300,000 journalist records from Wikidata.</p><p>I designed tests for synthetic examples using blind judges and control cases. I worked with AI research and coding agents throughout. Under the rules I set, language models can assist research and annotation but never produce published scores. Hyplate does not score individuals.</p></details>
+          <article class="job hyplate">
+            <div class="job-head"><h3>Hyplate</h3><span class="date">January 2026–present</span></div>
+            <p class="job-role">Founder and Research Lead · <a href="https://codebook.hyplate.io/">codebook.hyplate.io</a></p>
+            <p>Hyplate is an independent research project developing methods to measure and evaluate persuasion, manipulation and bias in language across text, voice, images and video.</p>
+            <details>
+              <summary>Research methods and engineering</summary>
+              <ul>
+                <li><strong>Quantifying persuasion, manipulation and bias.</strong> I drew on over 200 published sources to define 46 metrics for persuasive and manipulative communication. Each has a formula, observable features and explicit assumptions.</li>
+                <li><strong>A taxonomy for human judgement.</strong> I wrote a codebook of 124 persuasion and propaganda techniques. Decision tests, boundary rules and near-miss examples help different annotators assign the same label.</li>
+                <li><strong>Checks on AI-generated material.</strong> I designed tests in which judges evaluate examples without knowing the intended label. Control examples must not trigger that label. I also test whether each formula can be run exactly as written.</li>
+                <li><strong>Engineering.</strong> I built crawlers, a typed data schema and a pipeline to collect about 300,000 records from Wikidata. I released hyplate-metrics 0.1, a Python package that computes text metrics from raw articles.</li>
+                <li><strong>Working with AI agents.</strong> Throughout the project, I directed AI research and coding agents on literature review, schema design and implementation, then checked their work against the sources.</li>
+              </ul>
+            </details>
           </article>
           <article class="job"><div class="job-head"><h3>Virgin Media O2</h3><span class="date">Jul 2023–present</span></div><p class="job-role">Data Scientist &amp; Machine Learning Engineer</p><p>I lead work on recommendation systems for mobile and digital channels using Vertex AI and SageMaker. I deployed call-routing models for retention and acquisition, built a causal modelling pipeline for discount decisions and automated model deployment, monitoring and retraining.</p></article>
           <article class="job"><div class="job-head"><h3><a href="https://www.diverse-ai.org/">Diverse AI</a></h3><span class="date">2024–present</span></div><p class="job-role">Education Lead</p><p>I lead and deliver AI talks and workshops for industry clients and community audiences. To improve representation of the Global South in AI training data, I collected, annotated and validated our first batch of images and published it on <a href="https://www.kaggle.com/datasets/diverseai/diverse-image-generation">Kaggle</a>.</p></article>
@@ -62,7 +72,7 @@
       <section class="section" id="work" aria-labelledby="work-heading">
         <div class="section-head"><h2 id="work-heading">Projects</h2></div>
         <div class="projects">
-          <article class="project"><p class="eyebrow">Media safety</p><h3>Hyplate</h3><p>I released hyplate-metrics 0.1, a Python package that computes text metrics from raw news articles. I also specified the datasets and models needed for the remaining metrics.</p><a href="https://github.com/hyplate">Hyplate on GitHub ↗</a></article>
+          <article class="project"><p class="eyebrow">Language evaluation</p><h3>Hyplate</h3><p>I released hyplate-metrics 0.1, a Python package that computes text metrics from raw news articles. The accompanying codebook defines 124 persuasion and propaganda techniques.</p><a href="https://github.com/hyplate">Hyplate on GitHub ↗</a></article>
           <article class="project"><p class="eyebrow">Synthetic data</p><h3>Burfa</h3><p>I created Burfa, a multi-agent framework for generating synthetic data for ethical machine learning research and prototyping.</p><a href="https://github.com/burfaai/burfa">Burfa on GitHub ↗</a></article>
           <article class="project"><p class="eyebrow">Dataset annotation</p><h3>Diverse Spectrum</h3><p>I collected, annotated and validated the first batch of Diverse AI’s image dataset to better represent communities across the Global South.</p><div class="resources"><a href="https://www.kaggle.com/datasets/diverseai/diverse-image-generation">Kaggle dataset ↗</a><a href="https://github.com/eneyi/divimag">Divimag on GitHub ↗</a></div></article>
           <article class="project"><p class="eyebrow">Agentic AI · Image annotation</p><h3>Divimag Annotator</h3><p>CrewAI-powered agents for image annotation, including detection and counting of visual diversity indicators.</p><a href="https://github.com/eneyi/divimag/tree/main/divimag/agents/annotator">Explore the annotator <span aria-hidden="true">↗</span></a></article>
